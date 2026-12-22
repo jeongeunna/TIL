@@ -20,3 +20,7 @@ env/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Separate Private repository (excluded from public TIL)
+Python/BaekJoon/
+
