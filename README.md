@@ -1,16 +1,4 @@
-# TIL / Study (Python & AICE)
-
-## 시작하게 된 이유 (Motivation)
-AI 시대에 코드가 자동으로 생성되는 환경일수록, 직접 코드를 읽고 바닥부터 작성할 줄 아는 기본기가 중요하다고 생각했습니다.  
-도구에 의존하기보다 **처음부터 원초적으로 직접 타이핑하며 코딩 감각을 되찾는 과정**과 **AICE(AI Certificate for Everyone) 자격증 준비 과정**을 꾸준히 기록하는 연습용(TIL / Study) 저장소입니다.
-
----
-
-## 학습 목표 (Goals)
-- **Back to Basics**: Python 기초 문법과 자료구조를 처음부터 직접 작성하며 체화하기
-- **AICE 자격증 취득**: 데이터 처리, 시각화, 머신러닝/딥러닝 기초 실습 및 자격증 대비
-
----
+# TIL / Study
 
 ## 디렉터리 구조 (Directory Structure)
 ```text
