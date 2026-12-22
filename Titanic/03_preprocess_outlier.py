@@ -1,3 +1,5 @@
+# 고장 난 데이터 수리해서 새 파일로 저장하기 (전처리)
+
 from pathlib import Path
 import pandas as pd
 

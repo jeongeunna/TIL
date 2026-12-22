@@ -1,3 +1,5 @@
+# train.csv을 열어서 빈칸이면 True, 값이 있으면 False로 검사한 뒤 합계(sum)를 내서 "어디에 빈칸이 몇 개 있는지, 숫자가 이상하게 큰 건 없는지" 확인만 한 단계
+
 from pathlib import Path
 import pandas as pd
 

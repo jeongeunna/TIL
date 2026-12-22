@@ -1,3 +1,5 @@
+# 글자를 숫자로 번역한 뒤, AI에게 공부시키고 시험 보기
+
 from pathlib import Path
 import pandas as pd
 from sklearn.ensemble import RandomForestClassifier

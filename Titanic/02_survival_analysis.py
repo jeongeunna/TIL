@@ -1,3 +1,5 @@
+# train.csv을 가지고 성별, 객실 등급, 나이대별로 묶어서 생존율과 사망률을 소수점 셋째 자리까지 표로 뽑아본 단계
+
 from pathlib import Path
 import pandas as pd
 
