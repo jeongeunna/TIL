@@ -15,11 +15,11 @@
 ## 학습 기록 (Study Log)
 
 ### Data Analysis & ML Practice
-- [x] **Kaggle Titanic: 생존/사망 요인 분석 및 예측 ([`Titanic/`](./Titanic))**
+- [x] **Kaggle Titanic: 생존/사망 요인 분석 및 이상치 처리 비교 실험 ([`Titanic/`](./Titanic))**
   - [`01_data_check.py`](./Titanic/01_data_check.py): `Pandas` `DataFrame` 로드, 결측치(`isnull`) 및 기초 통계량(`describe`) 탐색
   - [`02_survival_analysis.py`](./Titanic/02_survival_analysis.py): 성별(`Sex`), 객실 등급(`Pclass`), 연령대(`AgeGroup`)별 사망률·생존율 분석 (`groupby`, `pivot_table`, `cut`)
-  - [`03_preprocess_outlier.py`](./Titanic/03_preprocess_outlier.py): 결측치 대체(`median`, `mode`) 및 `IQR` 기준 운임(`Fare`) 이상치 `Clipping` 전처리
-  - [`04_predict_model.py`](./Titanic/04_predict_model.py): 범주형 인코딩(`map`, `get_dummies`) 및 `RandomForestClassifier` 생존 예측 (검증 정확도 **81.01%**)
+  - [`exp1_outlier_clip/`](./Titanic/exp1_outlier_clip): 결측치 대체 및 `IQR` 상한선(`65.63`) 기준 운임 이상치 `Clipping` 전처리 · 예측 (`81.01%`)
+  - [`exp2_outlier_keep/`](./Titanic/exp2_outlier_keep): 고액 운임 이상치(`512.33`) 유지 전처리 및 처리 방식별 모델(`RandomForest` `81.01%` / `LogisticRegression` `82.12%`) 비교 실험
 
 ### AICE
 - [x] **Part 1: 기초 문법 및 분석 환경 점검**

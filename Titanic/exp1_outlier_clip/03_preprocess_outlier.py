@@ -4,7 +4,7 @@ from pathlib import Path
 import pandas as pd
 
 BASE_DIR = Path(__file__).resolve().parent
-DATA_PATH = BASE_DIR / "titanic" / "train.csv"
+DATA_PATH = BASE_DIR.parent / "titanic" / "train.csv"
 SAVE_PATH = BASE_DIR / "titanic_cleaned.csv"
 
 try:
